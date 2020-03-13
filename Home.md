@@ -7,4 +7,4 @@ Welcome to the Toasty wiki!
 * [Schema](https://github.com/Heyitswilson/Etsy-Fullstack/wiki/Schema)
 * [Sample State](https://github.com/Heyitswilson/Etsy-Fullstack/wiki/Sample-State)
 * [Frontend Routes and Components](https://github.com/Heyitswilson/Etsy-Fullstack/wiki/Frontend-routes-and-components)
-* [Backend Routes](https://github.com/Heyitswilson/Etsy-Fullstack/wiki/Backend-Routes)
+* [Backend Routes](https://github.com/Heyitswilson/Toasty-fullstack/wiki/Backend-Routes)
