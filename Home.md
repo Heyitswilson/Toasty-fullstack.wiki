@@ -6,5 +6,5 @@ Welcome to the Toasty wiki!
 * [MVP List](https://github.com/Heyitswilson/Toasty-fullstack/wiki/MVP-list)
 * [Schema](https://github.com/Heyitswilson/Etsy-Fullstack/wiki/Schema)
 * [Sample State](https://github.com/Heyitswilson/Etsy-Fullstack/wiki/Sample-State)
-* [Frontend Routes and Components](https://github.com/Heyitswilson/Etsy-Fullstack/wiki/Frontend-routes-and-components)
+* [Frontend Routes and Components](https://github.com/Heyitswilson/Toasty-fullstack/wiki/Frontend-routes-and-components)
 * [Backend Routes](https://github.com/Heyitswilson/Toasty-fullstack/wiki/Backend-Routes)
